@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire 2</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Vos coordonnées</legend>
+        <table>
+            <tr>
+                <td>Nom:</td>
+                <td><label for="nom"></label></td>
+                <td><input type="text" id="nom" name="nom"></td>
+            </tr>
+        </table>
+       <table>
+        <tr>
+                <td>Prénom:</td>
+                <td><label for="prenom"></label></td>
+                <td><input type="text" id="prenom" name="prenom"></td>
+     </tr>
+            </table>
+            <table>
+            <tr>
+                <td>Date de naissance:</td>
+                <td><label for="dnn"></label></td>
+                <td><input type="date" id="dnn" name="dnn"></td>
+            </tr>
+        </table>
+         <table>
+            <tr>
+                <td>Mail:</td>
+                <td><label for="mail"></label></td>
+                <td><input type="email" id="mail" name="mail"></td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>Votre site:</td>
+                <td><label for="site"></label></td>
+                <td><input type="url" id="site" name="site"></td>
+            </tr>
+        </table>
+         <table>
+            <tr>
+                <td>Code:</td>
+                <td><label for="pss"></label></td>
+                <td><input type="password" id="pss" name="pss"></td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>Genre:</td>
+                <td><label for="gr"></label></td>
+                <td><input type="radio" value="femme" name="gr">Femme</td>
+                 <td><input type="radio" value="homme" name="gr">Homme</td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>Pays:</td>
+                <td><label for="pys"></label></td>
+                <td><select name="select" id="Pays">
+<option value="">Choisir</option>
+<option value="australie">Australie</option>
+<option value="canada">Canada</option>
+<option value="maroc">Maroc</option>
+<option value="france">France</option>
+                </select></td>
+                 </tr>
+        </table>
+    </fieldset>
+    <fieldset>
+        <legend>Vos gouts</legend>
+        <input type="checkbox" id="v1" name="v1">
+        <label for="v1">Tarte aux fraises à la crème d'amandes</label><br>
+        <input type="checkbox" id="v2" name="v2">
+        <label for="v2">Tarte aux prunes</label><br>
+        <input type="checkbox" id="v3" name="v3">
+        <label for="v3">Tarte rustique aux mirabeles de Lorraine, noisettes et miel</label><br>
+<textarea></textarea>
+    </fieldset>
+    <fieldset>
+        <legend>Envoyez nous votre photo</legend>
+<input type="file" id="nom" name="nom" size="30"><br><br>
+<button type="reset">Effacer</button>
+<button type="submit">Envoyer</button>
+    </fieldset>
+
+</body>
+</html>
